@@ -62,6 +62,7 @@ npm.cmd run dev
 ## Деплой
 
 Проект подготовлен для GitHub Pages через workflow `.github/workflows/pages.yml`.
+Workflow собирает static export и публикует папку `out` в ветку `gh-pages`.
 
 После push в ветку `main` GitHub Actions соберет статическую версию сайта и опубликует ее по адресу:
 

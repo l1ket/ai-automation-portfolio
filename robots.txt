@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://l1ket.github.io/ai-automation-portfolio/sitemap.xml

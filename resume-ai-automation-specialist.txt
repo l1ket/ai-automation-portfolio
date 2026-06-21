@@ -1,0 +1,79 @@
+AI Automation Specialist | AI Generalist
+
+Summary
+AI Automation Specialist with hands-on Python, Django, SQL, API integrations
+and LLM tooling. I build internal AI assistants, document-processing pipelines,
+RAG search, chatbots, reporting automation and small business tools that help
+teams reduce repetitive work.
+
+Target role examples
+- Search for business processes that can be automated with AI and estimate
+  expected impact before implementation.
+- Build internal chatbots, assistants and mini-tools for teams using LLM APIs,
+  Telegram interfaces and Django/DRF backends.
+- Automate document processing for invoices, contracts and waybills with OCR,
+  extraction, validation and human-in-the-loop review.
+- Build knowledge-base search with RAG, vector databases and answer citations.
+- Integrate AI tools with internal systems through REST APIs, webhooks and CRM APIs.
+- Automate reports, analytics summaries and recurring digests with Python, SQL,
+  Celery and scheduled jobs.
+- Help teams with prompts, templates, internal documentation and AI usage guides.
+- Run pilots for concrete business tasks, measure results and suggest improvements.
+
+Core skills
+- Python
+- Django
+- Django REST Framework
+- Django ORM
+- Django Admin
+- SQL
+- API Integration
+- LLM
+- Automation
+- AI Agents
+- RAG
+- Prompt Engineering
+
+AI
+- OpenAI
+- Claude
+- Gemini
+- LangChain
+- RAG
+- Vector databases
+- Prompt Engineering
+
+Backend
+- Python
+- Django
+- Django REST Framework
+- Django ORM
+- Django Admin
+- FastAPI
+- PostgreSQL
+- Redis
+- Celery
+- REST API
+- Webhooks
+- Auth and permissions
+
+Automation
+- n8n
+- Make
+- Zapier
+- Telegram Bots
+- CRM integrations
+- Scheduled reports
+- Email and messenger digests
+
+Selected cases
+- Internal AI assistant: Telegram bot + Django/DRF API + LLM prompts for fast
+  answers, templates and team support.
+- Document-processing assistant: LLM + OCR + Django Admin + Celery pipeline for
+  invoices and contracts, reducing manual processing time by up to 80%.
+- Knowledge-base search: RAG + vector database + Django API, answers in seconds
+  with links to source documents.
+- Automated weekly reporting: Python + SQL + LLM summaries + BI, saving several
+  hours per week.
+- API integration pilot: connected AI extraction results to internal CRM and
+  database workflows through REST API and webhooks.
